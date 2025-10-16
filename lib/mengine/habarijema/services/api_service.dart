@@ -4,7 +4,7 @@ import 'package:image_picker/image_picker.dart';
 import '../models/video.dart';
 
 class ApiService {
-  static const String baseUrl = 'http://127.0.0.1:80/kanisahalisi/habarijema'; // Update with Render URL
+  static const String baseUrl = 'http://127.0.0.1:80/kanisahalisi_host/habarijema'; // Update with Render URL
 
   static Future<List<Video>> getVideos() async {
     final response = await http.get(Uri.parse('$baseUrl/read_video.php'));

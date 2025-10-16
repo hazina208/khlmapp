@@ -4,7 +4,7 @@ import 'package:image_picker/image_picker.dart';
 import '../models/picture.dart';
 
 class ApiService {
-  static const String baseUrl = 'http://127.0.0.1:80/kanisahalisi/kanisataifa'; // Update with Render URL
+  static const String baseUrl = 'http://127.0.0.1:80/kanisahalisi_host/kanisataifa'; // Update with Render URL
 
   static Future<List<Picture>> getPictures() async {
     final response = await http.get(Uri.parse('$baseUrl/read.php'));
